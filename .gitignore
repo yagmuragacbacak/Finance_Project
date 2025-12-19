@@ -1,0 +1,21 @@
+# Python derleme dosyalari (Gereksiz)
+__pycache__/
+*.pyc
+
+# Sanal Ortam Klasorleri (Bilgisayarına özeldir, yüklenmez)
+.venv/
+env/
+venv/
+
+# Sistem dosyalari (Mac kullaniyorsun, bu dosyalar oluşabilir)
+.DS_Store
+
+# Veritabanı dosyalari (Eğer varsa ve yüklenmesini istemiyorsan)
+*.db
+*.sqlite3
+
+# Gizli bilgiler (Varsa)
+.env
+
+# VS Code ayarlari
+.vscode/
